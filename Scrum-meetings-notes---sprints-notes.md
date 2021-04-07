@@ -1,8 +1,8 @@
 # 08.04.2021 - 14.04.2021
-## Sprint link: 
+### Sprint link: 
 https://github.com/Academic-Laboratory-Group/STMSmartHome/milestone/2  
 
-## ScrumBoard: 
+### ScrumBoard: 
 https://github.com/Academic-Laboratory-Group/STMSmartHome/projects/3
 
 # 27.03.2021 - 07.04.2021
