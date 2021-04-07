@@ -1,25 +1,25 @@
 # 08.04.2021 - 14.04.2021
-### Sprint link: 
+#### Sprint link: 
 https://github.com/Academic-Laboratory-Group/STMSmartHome/milestone/2  
 
-### ScrumBoard: 
+#### ScrumBoard: 
 https://github.com/Academic-Laboratory-Group/STMSmartHome/projects/3
 
-## Additional notes:
+### Additional notes:
 UML and basic classes.
 
-## Retrospection notes:
+### Retrospection notes:
 
 
 # 27.03.2021 - 07.04.2021
-### Sprint link: 
+#### Sprint link: 
 https://github.com/Academic-Laboratory-Group/STMSmartHome/milestone/1  
 
-### ScrumBoard: 
+#### ScrumBoard: 
 https://github.com/Academic-Laboratory-Group/STMSmartHome/projects/1
   
-## Additional notes:
+### Additional notes:
 Basic project setup and designing.
 
-## Retrospection notes:
+### Retrospection notes:
 Easter took one weekend from the sprint. Additionally, it is our first one.
