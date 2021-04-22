@@ -1,3 +1,14 @@
+# 22.04.2021 - 29.04.2021
+#### ScrumBoard: 
+https://github.com/Academic-Laboratory-Group/STMSmartHome/projects/5
+
+### Additional notes:
+GUI, repo maintenance, plan how to connect backend with frontend
+
+### Retrospection notes:
+Points: 18/18
+
+
 # 15.04.2021 - 22.04.2021
 #### ScrumBoard: 
 https://github.com/Academic-Laboratory-Group/STMSmartHome/projects/4
@@ -6,7 +17,8 @@ https://github.com/Academic-Laboratory-Group/STMSmartHome/projects/4
 UML to the finish and engine implementation.
 
 ### Retrospection notes:
-Points: /18
+Points: 18/18
+We have more knowledge about design patterns. About compiling in c++98 and c++11, we have got to know how much different is one from the other and how improved is c++11. Bad thing was that we spend a lot of time on the configuration of IDE to work with c++11 and that's why we were trying to stay with c++98. After problems with vector (which was very truncated regarding c++11), we decided that we must move into the newer version to have a more object-oriented project. We got success with configuration and our project is c++11 from now on.
 
 
 # 08.04.2021 - 15.04.2021
