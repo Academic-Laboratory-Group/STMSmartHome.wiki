@@ -6,7 +6,7 @@ https://github.com/Academic-Laboratory-Group/STMSmartHome/projects/5
 GUI, repo maintenance, plan how to connect backend with frontend
 
 ### Retrospection notes:
-Points: 18/18
+Points: /22
 
 
 # 15.04.2021 - 22.04.2021
