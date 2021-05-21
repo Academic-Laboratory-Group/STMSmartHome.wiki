@@ -1,3 +1,15 @@
+# 21.05.2021 - 28.05.2021
+#### ScrumBoard: 
+https://github.com/Academic-Laboratory-Group/STMSmartHome/projects/6
+
+### Additional notes:
+C++17, start implementation of the backend. 
+
+### Retrospection notes:
+Points: /18
+
+There was a break (close to the whole month) because of the studies...
+
 # 22.04.2021 - 29.04.2021
 #### ScrumBoard: 
 https://github.com/Academic-Laboratory-Group/STMSmartHome/projects/5
@@ -6,7 +18,7 @@ https://github.com/Academic-Laboratory-Group/STMSmartHome/projects/5
 GUI, repo maintenance, plan how to connect backend with frontend
 
 ### Retrospection notes:
-Points: /22
+Points: 22/22
 
 
 # 15.04.2021 - 22.04.2021
