@@ -8,7 +8,9 @@ C++17, start implementation of the backend.
 ### Retrospection notes:
 Points: /18
 
+---
 > There was a break (close to the whole month) because of the studies...
+---
 
 # 22.04.2021 - 29.04.2021
 #### ScrumBoard: 
