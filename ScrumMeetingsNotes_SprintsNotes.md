@@ -3,10 +3,10 @@
 https://github.com/Academic-Laboratory-Group/STMSmartHome/projects/7
 
 ### Additional notes:
-Finish backend and fix all bugs. 30 points because we want to do as much as we can before releasing the project to judgement.
+Finish backend and fix all bugs. 30 points because we want to do as much as we can before releasing the project to judgment. We have added a task with a rooms bug because we want to finish the project as soon as possible
 
 ### Retrospection notes:
-Points: /30
+Points: /30 + 3
 
 # 21.05.2021 - 29.05.2021
 #### ScrumBoard: 
