@@ -1,16 +1,22 @@
-# 21.05.2021 - 28.05.2021
+# 30.05.2021 - 06.06.2021
+#### ScrumBoard: 
+https://github.com/Academic-Laboratory-Group/STMSmartHome/projects/7
+
+### Additional notes:
+Finish backend and fix all bugs.
+
+### Retrospection notes:
+Points: /
+
+# 21.05.2021 - 29.05.2021
 #### ScrumBoard: 
 https://github.com/Academic-Laboratory-Group/STMSmartHome/projects/6
 
 ### Additional notes:
-C++17, start implementation of the backend. 
+C++17, start implementation of the backend. Because we do not really start, we just implement almost the whole backend, we extended the sprint by one day.
 
 ### Retrospection notes:
-Points: /18
-
----
-> There was a break (close to the whole month) because of the studies...
----
+Points: 18/18
 
 # 22.04.2021 - 29.04.2021
 #### ScrumBoard: 
