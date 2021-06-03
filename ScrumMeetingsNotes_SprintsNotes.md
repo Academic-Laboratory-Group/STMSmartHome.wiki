@@ -4,7 +4,7 @@ https://github.com/Academic-Laboratory-Group/STMSmartHome/projects/7
 
 ### Additional notes:
 Finish backend and fix all bugs. 30 points because we want to do as much as we can before releasing the project to judgment. We have added a task with a rooms bug because we want to finish the project as soon as possible.  
-All tasks were finished with the result on YouTube [YT](https://www.youtube.com/watch?v=28xRfD5T_kk).
+All tasks were finished with the result on [YouTube ](https://www.youtube.com/watch?v=28xRfD5T_kk).
 
 ### Retrospection notes:
 Points: 48/30 + 18
