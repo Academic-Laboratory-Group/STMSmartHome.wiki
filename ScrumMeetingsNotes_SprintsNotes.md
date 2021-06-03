@@ -1,12 +1,13 @@
-# 30.05.2021 - 06.06.2021
+# 30.05.2021 - 03.06.2021
 #### ScrumBoard: 
 https://github.com/Academic-Laboratory-Group/STMSmartHome/projects/7
 
 ### Additional notes:
-Finish backend and fix all bugs. 30 points because we want to do as much as we can before releasing the project to judgment. We have added a task with a rooms bug because we want to finish the project as soon as possible
+Finish backend and fix all bugs. 30 points because we want to do as much as we can before releasing the project to judgment. We have added a task with a rooms bug because we want to finish the project as soon as possible.  
+All tasks were finished with the result on YouTube [YT](https://www.youtube.com/watch?v=28xRfD5T_kk).
 
 ### Retrospection notes:
-Points: /30 + 3
+Points: 48/30 + 18
 
 # 21.05.2021 - 29.05.2021
 #### ScrumBoard: 
