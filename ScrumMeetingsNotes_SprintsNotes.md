@@ -19,6 +19,10 @@ C++17, start implementation of the backend. Because we do not really start, we j
 ### Retrospection notes:
 Points: 18/18
 
+---
+> There was a break (close to the whole month) because of the studies...
+---
+
 # 22.04.2021 - 29.04.2021
 #### ScrumBoard: 
 https://github.com/Academic-Laboratory-Group/STMSmartHome/projects/5
